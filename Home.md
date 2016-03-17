@@ -1,6 +1,6 @@
 2008年〜2013年 (65タイトル = 約11タイトル/年)
 ------------------
-- [DEATH NOTE](http://www.amazon.com/dp/B001CZJP0S) ← 初めて観た英語アニメ
+- [DEATH NOTE](http://www.amazon.com/dp/B001CZJP0S)
 - [らき☆すた (Lucky Star)](http://www.amazon.com/dp/B001662FKA)
 - [涼宮ハルヒの憂鬱 (The Melancholy of Haruhi Suzumiya)](http://www.amazon.com/dp/B003KO1JRQ)
 - [CLANNAD](http://www.amazon.com/dp/B003E51VUQ)
