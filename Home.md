@@ -111,3 +111,5 @@
 - [境界の彼方 (Beyond the Boundary)](http://www.amazon.com/dp/B010CVUXY4)
 - [まりあ†ほりっく (Maria Holic)](http://www.amazon.com/dp/B00FJX98BK)
 - [いちばんうしろの大魔王 (Demon King Daimao)](http://www.amazon.com/dp/B004SGWYY2)
+- [アウトブレイク・カンパニー (Outbreak Company)](http://www.amazon.com/dp/B00PTUB49W)
+- [ブラック・ブレット (Black Bullet)](http://www.amazon.com/dp/B010CVUYO8)
